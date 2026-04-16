@@ -21,3 +21,12 @@ Para realizar a função [NOME DA FUNÇÃO], o usuário percorre:
 a leitura.
 * **Navegação:** Implementamos nomes intuitivos nos botões (ex: em vez de
 "OK", usamos "Salvar Alterações").
+
+### Status das Rotas
+Quando o usuário clica no botão "Realizar Ação", o sistema envia a solicitação para o Controller. O Controller simula a validação da ação e retorna uma resposta indicando sucesso, mantendo ou redirecionando o fluxo da aplicação.
+
+### Feedback ao Usuário
+O sistema avisa o usuário exibindo uma mensagem na tela informando que a ação está sendo processada. Além disso, a cor do texto é alterada, proporcionando um feedback visual imediato.
+
+### Dificuldades Técnicas
+Tive dificuldade em entender como separar corretamente a lógica do JavaScript (comportamento) da estrutura HTML (interface), principalmente na comunicação entre a View e o Controller.
